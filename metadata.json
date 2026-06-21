@@ -1,0 +1,6 @@
+{
+  "name": "Business Process Mapping & Optimization Case Study",
+  "description": "An interactive, portfolio-ready Business Analyst case study dashboard featuring process mapping, workflow metrics, bottleneck analysis, process simulation, resume builders, and interview preparation utilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .brutalist-border {
+    border: 1px solid #333333 !important;
+  }
+  .neon-accent {
+    color: #D1FF00 !important;
+  }
+  .neon-bg {
+    background-color: #D1FF00 !important;
+    color: #000000 !important;
+  }
+  .serif-font {
+    font-family: 'Georgia', serif !important;
+    font-style: italic !important;
+  }
+  .mono-font {
+    font-family: 'Courier New', Courier, monospace !important;
+  }
+}
+
+/* Global scrollbar and custom selections */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+::-webkit-scrollbar-thumb {
+  background: #2A2A2A;
+  border-radius: 0px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D1FF00;
+}
+
+::selection {
+  background-color: #D1FF00;
+  color: #000000;
+}
+
+body {
+  background-color: #0A0A0A;
+  color: #FFFFFF;
+}
+
+/* Custom animation for neon pulses */
+@keyframes neonPulse {
+  0%, 100% { opacity: 0.8; }
+  50% { opacity: 1; filter: drop-shadow(0 0 4px #D1FF00); }
+}
+
+.neon-pulse {
+  animation: neonPulse 2s infinite;
+}
